@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #e4e7eb);
+  min-height: 100vh;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  background: #ffffff;
+  width: 100%;
+  max-width: 800px;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+  justify-content: center;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: black;
+}
+
+
+.navbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #333;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.nav-links a:hover {
+  background: #f0f0f0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+form label {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+form input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #666;
+}
+
+form button {
+  margin-top: 10px;
+  background: #111;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+form button:hover {
+  background: #333;
+}
+
+
+h2 {
+  text-align: center;
+  margin: 30px 0 15px;
+  font-size: 1.5rem;
+  color: black;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+
+button {
+  background: #f1f1f1;
+  border: none;
+  padding: 14px 18px;
+  margin: 10px 5px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #111;
+}
+
+button:hover {
+  background: #e0e0e0;
+  transform: translateY(-2px);
+}
+
+
+.artwork {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.artwork h2 {
+  margin-bottom: 15px;
+}
+
+.artwork img {
+  max-width: 100%;
+  width: 300px;
+  border-radius: 16px;
+  margin-bottom: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.artwork p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+  color: #444;
+}
